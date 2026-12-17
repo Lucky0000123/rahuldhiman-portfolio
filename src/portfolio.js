@@ -8,9 +8,9 @@ const settings = {
 //SEO Related settings
 const seo = {
   title:
-    "Rahul Dhiman | Mining Technology Lead — FMS, Mine Control & AHS Readiness",
+    "Rahul Dhiman | Mine Technology & FMS Leader — Production Planning, Dispatch & Mine Control",
   description:
-    "Rahul Dhiman, mining technology lead at Weda Bay Nickel: fleet management systems (Wenco), dispatch and mine control, autonomous haulage readiness, operational technology and in-house digital tools. Experience across Indonesia and the UAE.",
+    "Rahul Dhiman, mine technology and FMS leader at Weda Bay Nickel (Eramet), IWIP: fleet management systems (Wenco), production planning, dispatch and mine control, AHS foundations, operational technology and in-house digital tools. Experience across Indonesia and the UAE.",
   og: {
     title: "Rahul Dhiman | Mining Technology Lead",
     type: "website",
@@ -23,28 +23,32 @@ const greeting = {
   title: "Rahul Dhiman",
   logo_name: "Rahul Dhiman",
   subTitle:
-    "Mining technology and fleet management leader with 11+ years across open-pit mining and quarrying in Indonesia and the UAE.",
-  role: "Mining Technology Lead",
-  focus: "Fleet management · Mine control · Operational technology",
+    "Mine technology and production leader with 10+ years across nickel mining and quarry operations in Indonesia and the UAE.",
+  role: "Mine Technology & FMS Leader",
+  focus: "Production planning · Fleet management · Dispatch & mine control",
   credential:
     "Wenco Dynamic Dispatch training | Doctorate in Management in progress",
   // Rotates next to the role, one at a time (like a ticker).
   disciplines: [
     "FMS & Dispatch",
     "Mine Control",
-    "AHS Readiness",
+    "Production Planning",
+    "AHS Foundations",
     "Automation & OT",
     "Mining Data & AI",
   ],
   summary:
-    "I have 11+ years in open-pit mining and quarrying. At Weda Bay Nickel I lead 24 direct reports and own the fleet dispatch and safety platforms across four mine sites.",
+    "I have 10+ years across nickel mining and quarry operations. As Technical Advisor at Eramet's Weda Bay Nickel (IWIP), I lead a team of dispatch and fleet supervisors and run the G7 fleet management and safety platforms across four mine sites.",
   highlights: [
-    { value: "15 to 2–3 min", label: "dispatch response time" },
+    { value: "80%+", label: "faster dispatch response, 15 minutes to under 3" },
     {
       value: "+32%",
       label: "daily production gain the FMS rollout helped deliver",
     },
-    { value: "~40%", label: "fewer speeding violations" },
+    {
+      value: "2 h → 30 min",
+      label: "morning shift change, 0.5-1 extra trip per truck",
+    },
   ],
   location: "Based in Indonesia. Open to relocation or site rotation.",
   resumeLink:
@@ -94,9 +98,9 @@ const homePhotos = {
     webpSmall: "autonomy-network-safety-720.webp",
     aspectRatio: "3 / 2",
     alt:
-      "Illustration of autonomy readiness at an open-pit mine: connected haul trucks, solar-powered radio towers, geofenced haul roads, operator verification, CCTV and drone surveying",
+      "Illustration of AHS foundations at an open-pit mine: connected haul trucks, solar-powered radio towers, geofenced haul roads, operator verification, CCTV and drone surveying",
     caption:
-      "Autonomy readiness, connected mine infrastructure and safety technology · Illustrative composite",
+      "AHS foundations, connected mine infrastructure and safety technology · Illustrative composite",
   },
   controlRoom: {
     file: "automation-ot-digital.jpg",
@@ -119,10 +123,10 @@ const skills = {
       photo: "dispatch",
       skills: [
         "Technical owner of the dispatch and safety platform at Weda Bay Nickel: 1,000+ mobile assets across four mine sites, working with 10 mining contractors.",
-        "Replaced manual dispatch with real-time GPS, speed and onboard payload telemetry; dispatch response time fell from 15 minutes to 2–3.",
-        "Helped lead Stevin Rock’s greenfield Wenco FMS rollout, which contributed to a 32% increase in daily production.",
+        "Replaced radio dispatch with real-time GPS, speed and onboard payload telemetry, cutting dispatch response time by over 80%, from 15 minutes to under 3.",
+        "Led Stevin Rock’s greenfield Wenco FMS implementation, which supported a 32% increase in daily production.",
         "Designed and ran 24/7 mine control rooms at 95%+ platform uptime; Wenco Dynamic Dispatch training; short interval control with hourly Power BI plan revision.",
-        "Cut speeding violations ~40% with geofenced automated speed enforcement, AI driver monitoring (fatigue, seatbelt) and ADAS forward collision warning.",
+        "Cut speeding events by about 40% with geofenced automated speed enforcement, AI driver monitoring (fatigue, seatbelt) and ADAS forward collision warning.",
       ],
       softwareSkills: [
         {
@@ -163,19 +167,19 @@ const skills = {
       ],
     },
     {
-      title: "Autonomy Readiness, Networks & Safety Technology",
+      title: "AHS Foundations, Networks & Safety Technology",
       fileName: "CloudInfraImg",
       photo: "autonomy",
       skills: [
-        "Leads Autonomous Haulage System (AHS) operational readiness: network coverage, high-precision positioning, zone design, semi-autonomous workflows and remote allocation logic.",
-        "Built site-wide Rajant Kinetic Mesh networks (solar-powered towers, radios, repeaters), VHF/UHF and 4G/LTE coverage, and fibre backbones with RSTP, Ethernet/IP and Modbus TCP.",
-        "Built a site digital radio network with thousands of radios, each tied to a verified operator record; a QR identity system verifies permit, training, vehicle and job in one scan.",
+        "Built the foundations autonomous haulage (AHS) depends on: FMS, high-precision GNSS positioning, mesh and radio networks, geofenced zones and a 24/7 control room.",
+        "Built site-wide Rajant Kinetic Mesh networks (solar-powered towers, BreadCrumb nodes running InstaMesh, radios, repeaters), VHF/UHF and 4G/LTE coverage, and fibre backbones with RSTP, Ethernet/IP and Modbus TCP.",
+        "Upgraded the Motorola DMR radio network: 3,596 radios along a 68 km haul road, each tied to a verified operator record; a QR identity system verifies permit, training, vehicle and job in one scan.",
         "Rolled out fleet cameras, IoT sensors, haul-road CCTV and a 58-camera crusher network; trained 3,000+ operators and ~50 technical staff.",
         "Automated DJI M300 RTK drone stockpile surveys processed in Pix4D at ±2% volumetric accuracy.",
       ],
       softwareSkills: [
         {
-          skillName: "Autonomous Haulage (AHS)",
+          skillName: "AHS Foundations",
           fontAwesomeClassname: "mdi:robot-industrial",
           style: { color: "#1B5E20" },
         },
@@ -218,7 +222,7 @@ const skills = {
       skills: [
         "Led delivery of Siemens TIA Portal Structured Text and Function Block logic across 30+ conveyors, crushers and screens, sustaining 96%+ availability.",
         "Allen-Bradley ControlLogix safety interlocks (EN ISO 13849-1 Cat 3), PID feed control (±5%), Commissioned 35+ VFDs and soft starters, including regenerative braking on decline conveyors.",
-        "Built a production simulator on 170,899 measured haul-truck shifts: trip times, tonnes per route and trucks to roster, with scenario comparison (Python, SQL Server).",
+        "Built four-month fleet, production, fuel and maintenance forecasts, validated with a haulage simulator built on 483,425 weighbridge trips (four-month total within 3.6% of actual).",
         "Built an in-house FMS prototype (React, TypeScript) that became the benchmark for vendor trials, plus FastAPI telematics dashboards for the control room.",
         "Power BI with DAX, predictive-maintenance dashboards integrated with SAP PM; Lean Six Sigma Black Belt (DMAIC, root cause analysis).",
       ],
@@ -324,7 +328,7 @@ const degrees = {
       alt_name: "UCAM",
       duration: "In progress",
       descriptions: [
-        "Doctoral research on artificial intelligence and autonomous systems in open-pit mining: readiness, dispatch decision support and safety.",
+        "Doctoral research on AI-driven semi-autonomous fleet integration in open-pit mining: dispatch decision support and safety.",
       ],
       website_link: "https://www.ucam.edu/",
     },
@@ -407,15 +411,6 @@ const certifications = {
       color_code: "#1F70C199",
     },
     {
-      title: "Certified Lean Six Sigma Green Belt (CPD Accredited, Aug 2024)",
-      subtitle: "- IMC Certifications · Credential ID A022072-59912",
-      logo_path: "imc_logo.png",
-      certificate_link:
-        "https://drive.google.com/file/d/1CmfpgjicABWEdGf6u-4Q14EQuaKeZpxJ/view?usp=drive_link",
-      alt_name: "IMC Institute",
-      color_code: "#1F70C199",
-    },
-    {
       title: "Microsoft Power BI Data Analyst Specialization (Jul 2024)",
       subtitle: "- Microsoft · Credential ID CMCKBHP5B5FH",
       logo_path: "microsoft_logo.png",
@@ -423,16 +418,6 @@ const certifications = {
         "https://www.coursera.org/account/accomplishments/specialization/CMCKBHP5B5FH",
       alt_name: "Microsoft",
       color_code: "#D83B0199",
-    },
-    {
-      title: "Introduction to Internet of Things (Jul 2024)",
-      subtitle:
-        "- Indian Institute of Technology, Bombay · Credential ID MCHSL86BKJB7",
-      logo_path: "iit_bombay_logo.png",
-      certificate_link:
-        "https://www.coursera.org/account/accomplishments/records/MCHSL86BKJB7",
-      alt_name: "IIT Bombay",
-      color_code: "#FF6F0099",
     },
     {
       title:
@@ -443,33 +428,6 @@ const certifications = {
         "https://drive.google.com/file/d/1CBx69chuYajKW5bpBBvlCur8r0v1C3or/view?usp=drive_link",
       alt_name: "Arabian InfoTech",
       color_code: "#0073E699",
-    },
-    {
-      title:
-        "Project Management Professional (PMP) training — 35 contact hours (2024)",
-      subtitle: "- PMI member",
-      logo_path: "pmi_logo.png",
-      certificate_link: "https://www.pmi.org/",
-      alt_name: "PMI",
-      color_code: "#1E3A8A99",
-    },
-    {
-      title: "Emergency First Aid, Defibrillation and CPR (2024)",
-      subtitle: "- Highfield",
-      logo_path: "highfield_logo.png",
-      certificate_link:
-        "https://drive.google.com/file/d/1vF6Sht1_mF2A1omr95rc_drygvutrO1i/view?usp=drive_link",
-      alt_name: "Highfield",
-      color_code: "#FF000099",
-    },
-    {
-      title: "McKinsey Forward Program (Nov 2023)",
-      subtitle: "- McKinsey & Company",
-      logo_path: "mckinsey_logo.png",
-      certificate_link:
-        "https://www.credly.com/badges/88cbde2d-4506-4dd8-98d6-53f4c2dc6876/linked_in_profile",
-      alt_name: "McKinsey & Company",
-      color_code: "#00000099",
     },
     {
       title: "Wenco Fleet Management System — Dynamic Dispatch (Nov 2022)",
@@ -489,21 +447,12 @@ const certifications = {
       color_code: "#FFBB0099",
     },
     {
-      title: "Diploma in Quarry Management (2018)",
+      title: "Diploma in Quarry Management (2021)",
       subtitle: "- Institute of Quarrying",
       logo_path: "ioq_logo.png",
       certificate_link: "https://www.quarrying.org/",
       alt_name: "Institute of Quarrying",
       color_code: "#5C3B1E99",
-    },
-    {
-      title: "ISO 45001 — Occupational Health & Safety Management Systems",
-      subtitle: "- Udemy",
-      logo_path: "udemy_logo.png",
-      certificate_link:
-        "https://drive.google.com/file/d/1HnttHqbjOjy-r-dE7t9vwJWRxzB7VbY2/view?usp=drive_link",
-      alt_name: "Udemy",
-      color_code: "#A435F099",
     },
   ],
 };
@@ -513,7 +462,7 @@ const experience = {
   title: "Experience",
   subtitle: "Field delivery across mining and mineral processing",
   description:
-    "11+ years across quarry production, plant automation, fleet management and mine control in Indonesia and the UAE.",
+    "10+ years across quarry production, plant automation, production planning, fleet management and mine control in Indonesia and the UAE.",
   header_image_path: "experience.svg",
   sections: [
     {
@@ -521,14 +470,14 @@ const experience = {
       work: true,
       experiences: [
         {
-          title: "Fleet Management System Engineer / Technical Advisor",
-          company: "PT Eramet Indonesia Mining — Weda Bay Nickel",
+          title: "Technical Advisor – FMS & Mining Technology",
+          company: "PT Eramet Indonesia Mining — Weda Bay Nickel, IWIP",
           company_url: "https://www.wedabaynickel.com/",
           logo_path: "eramet_logo.png",
           duration: "Oct 2024 – Present",
           location: "Weda, North Maluku, Indonesia",
           description:
-            "Technical owner of dispatch and safety platforms across four sites and 1,000+ mobile assets. I lead 24 direct reports and work with 10 mining contractors. Real-time dispatch cut response from 15 minutes to 2–3, and speeding events fell about 40% after we introduced geofencing and automatic speed limits. I also lead autonomy readiness work and migrated shift reporting from SQL Server and Power BI to a PostgreSQL/TimescaleDB warehouse and eight web views.",
+            "I lead a team of dispatch and fleet supervisors running the G7 fleet management and safety platforms across four mine sites, 1,000+ mobile assets and 10 mining contractors. Real-time dispatch cut response time by over 80%, from 15 minutes to under 3, and my analysis of shift-change delays cut the morning handover from around 2 hours to 30 minutes, adding 0.5-1 extra trip per truck each shift. I run short-term planning (daily dispatch, production targets and ore blending to client quality specs) and long-term planning (four-month fleet, production, fuel and maintenance forecasts, within 3.6% of actual). I replaced manual sample labelling with a QR-coded grade sampling system, cut speeding events by about 40% with geofenced speed limits, and built live web dashboards for production and safety.",
           color: "#00539F",
         },
         {
@@ -539,33 +488,33 @@ const experience = {
           duration: "Feb 2024 – Sep 2024",
           location: "Ras Al Khaimah, UAE",
           description:
-            "Designed and commissioned the central crusher control room and a 58-camera network. Worked with operators and maintenance to add real-time monitoring and automatic feed control; weekly emergency stops fell from 12–15 to 5–7. Matched quarry truck arrivals to crusher demand with the FMS team.",
+            "Designed and commissioned the central crusher control room and a 58-camera network, moving 12 operators out of noisy, dusty field posts; near misses fell 35%. Live hopper and feeder views plus anti-bridging feed logic cut weekly emergency stops from 12–15 to 5–7. Matched quarry truck arrivals to crusher demand and set tonnes-per-hour targets.",
           color: "#4CAF50",
         },
         {
-          title: "Fleet Management System (FMS) Shift Engineer",
+          title: "Lead FMS Engineer",
           company: "Stevin Rock LLC",
           company_url: "https://www.stevinrock.ae/",
           logo_path: "stevin_rock_logo.png",
           duration: "Jan 2022 – Feb 2024",
           location: "Ras Al Khaimah, UAE",
           description:
-            "The site’s first FMS engineer. Helped lead the greenfield Wenco rollout from solar-powered Rajant towers to onboard hardware and live Dynamic Dispatch, working alongside Wenco engineers. The rollout contributed to a 32% increase in daily production. Tuned dispatch rules to hold excavator queues under two minutes and built Power BI views supervisors used to revise hourly plans.",
+            "Led the greenfield Wenco FMS implementation, from tower surveys and a solar-powered Rajant Kinetic Mesh network (BreadCrumb nodes running InstaMesh) to onboard commissioning and live Dynamic Dispatch; the rollout supported a 32% increase in daily production. Held excavator queues under two minutes, implemented VISIO ROCK stone detection for quality control, and built the Power BI dashboards supervisors used to adjust hourly plans.",
           color: "#4CAF50",
         },
         {
-          title: "Production Engineer",
+          title: "Crusher and Production Engineer",
           company: "Stevin Rock LLC",
           company_url: "https://www.stevinrock.ae/",
           logo_path: "stevin_rock_logo.png",
           duration: "Jan 2018 – Jan 2022",
           location: "Ras Al Khaimah, UAE",
           description:
-            "Led PLC and SCADA delivery across 30+ conveyors, crushers and screens, with availability above 96%. Planned daily and weekly production and commissioned 35+ VFDs and soft starters, including regenerative braking on decline conveyors.",
+            "Delivered Siemens TIA Portal and Allen-Bradley PLC logic (15,000+ lines) and SCADA/HMI across 30+ conveyors, crushers and screens, with plant availability above 96%. Ran daily and weekly plant planning, diagnosed bottlenecks to hit shift tonnage and quality targets, and commissioned 35+ VFDs and soft starters, contributing to around 10% lower electrical costs.",
           color: "#4CAF50",
         },
         {
-          title: "Electrical and Electronics Engineer",
+          title: "Technology and Electronics Engineer",
           company: "Stevin Rock LLC",
           company_url: "https://www.stevinrock.ae/",
           logo_path: "stevin_rock_logo.png",
@@ -640,15 +589,15 @@ const publications = {
       name: "Weda Bay Nickel: dispatch, mine control and fleet safety",
       createdAt: "2025-06-01T00:00:00Z",
       description:
-        "Technical owner across four mine sites and 1,000+ mobile assets. Real-time dispatch cut response from 15 minutes to 2–3. Speeding events fell about 40% after we introduced geofencing and automatic speed limits.",
+        "Four mine sites and 1,000+ mobile assets. Real-time dispatch cut response time by over 80%, from 15 minutes to under 3. Speeding events fell about 40% after geofenced speed limits.",
       url: "https://www.wedabaynickel.com/",
     },
     {
       id: "ahs-operational-readiness",
-      name: "Autonomous Haulage System (AHS) operational readiness programme",
+      name: "AHS foundations: FMS, GNSS, networks and control room",
       createdAt: "2025-09-01T00:00:00Z",
       description:
-        "Network coverage, high-precision positioning, zone design, semi-autonomous workflows and remote allocation logic: the readiness roadmap a site must complete before autonomy can run.",
+        "The groundwork autonomous haulage needs on a working mine: fleet management, high-precision GNSS, mesh and radio networks, geofenced zones and a 24/7 control room.",
       url: "https://www.wedabaynickel.com/",
     },
     {
@@ -674,7 +623,7 @@ const publications = {
       name: "Greenfield Wenco FMS at Stevin Rock",
       createdAt: "2023-06-01T00:00:00Z",
       description:
-        "Helped lead the site’s first FMS rollout, from tower surveys and a solar-powered Rajant mesh network to onboard commissioning with Wenco engineers. The rollout contributed to a 32% increase in daily production.",
+        "Led the greenfield Wenco FMS implementation, from tower surveys and a solar-powered Rajant Kinetic Mesh network to onboard commissioning. The rollout supported a 32% increase in daily production.",
       url: "https://www.wencomine.com/",
     },
     {
@@ -720,7 +669,7 @@ const publications = {
       name: "Siemens PLC Automation",
       createdAt: "2024-06-20T00:00:00Z",
       description:
-        "Troubleshoot and maintained Siemens PLC systems to automate crusher plants, ensuring system reliability and efficiency.",
+        "Troubleshot and maintained Siemens PLC systems to automate crusher plants, ensuring system reliability and efficiency.",
       url: "https://new.siemens.com/",
     },
     {
@@ -747,7 +696,7 @@ const productShowcase = [
     name: "Haulage Digital Twin: 3D Fleet Analysis and Shift Planning",
     stack: "Python · Flask · SQL Server · scikit-learn",
     description:
-      "I built this tool to test fleet assignments before a shift. The original model, developed on 170,899 measured truck shifts, forecasts trips and tonnes or estimates trucks from a target. A separate capacity simulation checks whether the loader can handle the plan. The demo shows forecasts and simulations, not measured production.",
+      "I built this tool to test fleet assignments before a shift. The original model, developed on 483,425 weighbridge trips, forecasts trips and tonnes or estimates trucks from a target. A separate capacity simulation checks whether the loader can handle the plan. The demo shows forecasts and simulations, not measured production.",
     url: "/showcases/haulage-digital-twin.pdf",
     linkLabel: "Read the eight-page walkthrough (PDF)",
     images: [
@@ -786,11 +735,10 @@ const featuredWork = [
     id: "greenfield-fms",
     context: "Stevin Rock · UAE",
     title: "Greenfield fleet management",
-    result: "The FMS rollout contributed to a 32% increase in daily production",
+    result: "The FMS rollout supported a 32% increase in daily production",
     problem:
       "Establish fleet dispatch and a reliable site network where no FMS existed.",
-    role:
-      "The site's first FMS engineer and a main lead of the implementation.",
+    role: "Led the implementation, from tower surveys to go-live.",
     delivery:
       "Tower surveys, solar-powered Rajant mesh, onboard installation with Wenco engineers, commissioning and shift-by-shift dispatch optimisation.",
     stack: "Wenco Dynamic Dispatch · Rajant · SQL · Power BI",
@@ -801,11 +749,12 @@ const featuredWork = [
     id: "dispatch-safety",
     context: "Weda Bay Nickel · Indonesia",
     title: "Dispatch and safety at scale",
-    result: "Dispatch response time fell from 15 minutes to 2–3",
+    result:
+      "Dispatch response time cut by over 80%, from 15 minutes to under 3",
     problem:
       "Replace manual dispatch and connect fleet visibility, safety interventions and mine control across four sites.",
     role:
-      "Technical owner of the dispatch and safety platforms across four sites, leading 24 direct reports and working with 10 mining contractors.",
+      "Technical Advisor for the dispatch and safety platforms across four sites, leading a team of dispatch and fleet supervisors and working with 10 mining contractors.",
     delivery:
       "Real-time GPS, speed and payload telemetry, 24/7 control rooms, geofenced speed enforcement, driver monitoring and ADAS.",
     stack: "Telematics · Mine control · Geofencing · Safety systems",
@@ -816,14 +765,14 @@ const featuredWork = [
     id: "simulation",
     context: "In-house digital build",
     title: "Production planning simulator",
-    result: "Built on 170,899 measured haul-truck shifts",
+    result: "Four-month forecast within 3.6% of actual production",
     problem:
       "Understand truck requirements and route capacity before committing a production plan.",
     role:
       "Built the simulator and checked its forecasts against measured operating data.",
     delivery:
       "Trip-time and tonnage forecasts, truck requirements and scenario comparison; corrected a cycle-time definition that overstated production forecasts.",
-    stack: "Python · Flask · SQL Server · Measured shift history",
+    stack: "Python · Flask · SQL Server · 483,425 weighbridge trips",
     href: "#/projects",
     linkLabel: "See the product screenshots",
   },
@@ -835,7 +784,7 @@ const contactPageData = {
     title: "Contact Me",
     profile_image_path: "animated_Rahul.png",
     description:
-      "Open to mining technology leadership, FMS, mine control, AHS readiness and operational technology roles. Based in Indonesia and open to relocation and FIFO. If you are building a fleet platform, improving dispatch or preparing a site for autonomy, I would welcome a conversation. My CV is available on request.",
+      "Open to senior mine technology, production planning, FMS, mine control and fleet leadership roles. Based in Indonesia and open to relocation and FIFO. If you are building a fleet platform, improving dispatch and planning, or laying the foundations for autonomy, I would welcome a conversation. My CV is available on request.",
   },
   addressSection: {
     title: "Based in",
