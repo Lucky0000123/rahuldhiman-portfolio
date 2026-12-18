@@ -21,7 +21,7 @@
 }
 .featured-all,
 .featured-link {
-  color: #0a5e95;
+  color: #9c4419;
   font-family: "Google Sans Medium";
   text-decoration: none;
 }
@@ -41,7 +41,7 @@
   padding: 28px;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 12px 36px -28px #001c55;
+  box-shadow: 0 12px 36px -28px #1a1d22;
 }
 .featured-card-top {
   display: flex;
@@ -53,7 +53,7 @@
   letter-spacing: 0.08em;
 }
 .featured-card-top span:first-child {
-  color: #0a5e95;
+  color: #9c4419;
   font-weight: bold;
 }
 .featured-card h3 {

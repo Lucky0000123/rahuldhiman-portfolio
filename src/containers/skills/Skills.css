@@ -9,12 +9,12 @@
 }
 
 .skills-accent-0 {
-  --accent: #0e6ba8;
-  --accent-soft: rgba(14, 107, 168, 0.1);
+  --accent: #b9531f;
+  --accent-soft: rgba(185, 83, 31, 0.1);
 }
 .skills-accent-1 {
   --accent: #0a9fb2;
-  --accent-soft: rgba(15, 181, 201, 0.12);
+  --accent-soft: rgba(224, 103, 47, 0.12);
 }
 .skills-accent-2 {
   --accent: #d98a0b;

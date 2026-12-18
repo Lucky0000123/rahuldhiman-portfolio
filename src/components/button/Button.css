@@ -24,19 +24,19 @@
   color: #ffffff;
   background-image: linear-gradient(
     110deg,
-    #001c55 0%,
-    #0e6ba8 55%,
-    #0fb5c9 100%
+    #1a1d22 0%,
+    #b9531f 55%,
+    #e0672f 100%
   );
   background-size: 180% 100%;
   background-position: 0% 50%;
-  box-shadow: 0 10px 24px -12px rgba(14, 107, 168, 0.75);
+  box-shadow: 0 10px 24px -12px rgba(185, 83, 31, 0.75);
 }
 
 .main-button--outline {
   color: var(--navy);
   background-color: rgba(255, 255, 255, 0.7);
-  border-color: rgba(0, 28, 85, 0.22);
+  border-color: rgba(26, 29, 34, 0.22);
 }
 
 /* Focus stays still; pointer presses provide immediate feedback. */

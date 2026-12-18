@@ -2,7 +2,7 @@
   "private": true,
   "name": "rahuldhiman-portfolio_",
   "version": "0.1.0",
-  "homepage": "https://lucky0000123.github.io/rahuldhiman-portfolio",
+  "homepage": "https://lucky0000123.github.io/rahuldhiman-portfolio/app",
   "scripts": {
     "build": "react-scripts --openssl-legacy-provider build && cp scripts/sw-killswitch.js build/service-worker.js && rm -f build/precache-manifest.*.js",
     "predeploy": "npm run build",

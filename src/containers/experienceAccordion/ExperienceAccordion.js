@@ -21,7 +21,7 @@ class ExperienceAccordion extends Component {
                   Header: {
                     style: () => ({
                       backgroundColor: "rgba(255, 255, 255, 0.8)",
-                      border: "1px solid rgba(14, 107, 168, 0.18)",
+                      border: "1px solid rgba(185,83,31, 0.18)",
                       borderRadius: "14px",
                       marginBottom: "6px",
                       paddingTop: "16px",
@@ -29,13 +29,13 @@ class ExperienceAccordion extends Component {
                       fontFamily: "Google Sans Bold",
                       fontSize: "18px",
                       color: `${theme.text}`,
-                      boxShadow: "0 10px 24px -18px rgba(0, 28, 85, 0.45)",
+                      boxShadow: "0 10px 24px -18px rgba(26,29,34, 0.45)",
                       transitionProperty: "background-color, border-color",
                       transitionDuration: "0.25s",
                       ":hover": {
-                        color: "#0E6BA8",
+                        color: "#B9531F",
                         backgroundColor: "#ffffff",
-                        borderColor: "#0FB5C9",
+                        borderColor: "#E0672F",
                       },
                     }),
                   },

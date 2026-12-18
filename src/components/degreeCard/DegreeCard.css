@@ -63,7 +63,7 @@
   top: 0;
   bottom: 0;
   width: 5px;
-  background: linear-gradient(180deg, #0e6ba8, #0fb5c9);
+  background: linear-gradient(180deg, #b9531f, #e0672f);
 }
 
 .degree-card:hover .card-body {
@@ -78,8 +78,8 @@
   padding: 20px 22px 14px 26px;
   background: linear-gradient(
     100deg,
-    rgba(14, 107, 168, 0.1),
-    rgba(15, 181, 201, 0.06) 60%,
+    rgba(185, 83, 31, 0.1),
+    rgba(224, 103, 47, 0.06) 60%,
     transparent
   );
   border-bottom: 1px solid var(--line);
@@ -154,7 +154,7 @@
   margin-top: 6px;
   padding: 7px 14px;
   border-radius: 999px;
-  border: 1px solid rgba(14, 107, 168, 0.35);
+  border: 1px solid rgba(185, 83, 31, 0.35);
   color: var(--blue);
   transition: background-color 0.25s ease, color 0.25s ease;
 }

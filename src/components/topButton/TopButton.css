@@ -12,8 +12,8 @@
   cursor: pointer;
   color: #ffffff;
   font-size: 1.1rem;
-  background: linear-gradient(135deg, #001c55, #0e6ba8 60%, #0fb5c9);
-  box-shadow: 0 14px 28px -12px rgba(14, 107, 168, 0.85);
+  background: linear-gradient(135deg, #1a1d22, #b9531f 60%, #e0672f);
+  box-shadow: 0 14px 28px -12px rgba(185, 83, 31, 0.85);
   opacity: 0;
   visibility: hidden;
   transform: translateY(16px) scale(0.9);
@@ -30,5 +30,5 @@
 #topButton:hover,
 #topButton:focus-visible {
   transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 18px 34px -12px rgba(14, 107, 168, 0.95);
+  box-shadow: 0 18px 34px -12px rgba(185, 83, 31, 0.95);
 }

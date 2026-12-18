@@ -137,7 +137,7 @@ const skills = {
         {
           skillName: "Dynamic Dispatch",
           fontAwesomeClassname: "mdi:swap-horizontal-bold",
-          style: { color: "#0E6BA8" },
+          style: { color: "#B9531F" },
         },
         {
           skillName: "Mine Control Room",

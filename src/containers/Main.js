@@ -10,27 +10,19 @@ import { settings } from "../portfolio.js";
 import Error404 from "../pages/errors/error404/Error";
 import RouteEffects from "../components/routeEffects/RouteEffects";
 
+const ToFront = () => {
+  window.location.replace("../");
+  return null;
+};
+
 export default class Main extends Component {
   render() {
     return (
       <HashRouter>
         <RouteEffects />
         <Switch>
-          <Route
-            path="/"
-            exact
-            render={(props) =>
-              settings.isSplash ? (
-                <Splash {...props} theme={this.props.theme} />
-              ) : (
-                <Home {...props} theme={this.props.theme} />
-              )
-            }
-          />
-          <Route
-            path="/home"
-            render={(props) => <Home {...props} theme={this.props.theme} />}
-          />
+          <Route path="/" exact render={() => <ToFront />} />
+          <Route path="/home" render={() => <ToFront />} />
           <Route
             path="/experience"
             exact

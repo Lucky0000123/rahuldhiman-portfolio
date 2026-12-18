@@ -27,8 +27,8 @@
   border-radius: 50%;
   background: radial-gradient(
     circle at 35% 35%,
-    rgba(15, 181, 201, 0.28),
-    rgba(14, 107, 168, 0.12) 55%,
+    rgba(224, 103, 47, 0.28),
+    rgba(185, 83, 31, 0.12) 55%,
     transparent 72%
   );
   z-index: -1;
@@ -36,7 +36,7 @@
 
 .page-hero-img svg,
 .page-hero-img img {
-  filter: drop-shadow(0 22px 30px rgba(0, 28, 85, 0.14));
+  filter: drop-shadow(0 22px 30px rgba(26, 29, 34, 0.14));
 }
 
 .page-hero .gradient-title {
@@ -126,8 +126,8 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(14, 107, 168, 0.35),
-    rgba(15, 181, 201, 0.45),
+    rgba(185, 83, 31, 0.35),
+    rgba(224, 103, 47, 0.45),
     rgba(245, 165, 36, 0.35),
     transparent
   );

@@ -34,7 +34,7 @@
   height: 420px;
   left: 48%;
   top: 0;
-  background: rgba(15, 181, 201, 0.45);
+  background: rgba(224, 103, 47, 0.45);
 }
 
 .greeting-glow-b {
@@ -51,7 +51,7 @@
   height: 380px;
   left: -6%;
   top: 44%;
-  background: rgba(14, 107, 168, 0.22);
+  background: rgba(185, 83, 31, 0.22);
   animation-delay: -11s;
 }
 
@@ -91,7 +91,7 @@
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.75);
   border: 1px solid var(--line);
-  box-shadow: 0 6px 18px -12px rgba(0, 28, 85, 0.4);
+  box-shadow: 0 6px 18px -12px rgba(26, 29, 34, 0.4);
   color: var(--blue);
   font-family: "Google Sans Medium";
   font-size: 13px;
@@ -166,11 +166,11 @@
 .greeting-discipline {
   display: inline-block;
   font-family: "Google Sans Bold";
-  background: linear-gradient(100deg, #0e6ba8 0%, #0fb5c9 100%);
+  background: linear-gradient(100deg, #b9531f 0%, #e0672f 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  color: #0e6ba8;
+  color: #b9531f;
   animation: discipline-in 0.55s var(--ease-out) both;
 }
 
@@ -218,7 +218,7 @@
   position: absolute;
   inset: 18px -18px -18px 18px;
   border-radius: 28px;
-  border: 2px dashed rgba(14, 107, 168, 0.28);
+  border: 2px dashed rgba(185, 83, 31, 0.28);
   z-index: -1;
 }
 
@@ -229,7 +229,7 @@
   overflow: hidden;
   padding: 5px;
   background: var(--brand-gradient);
-  box-shadow: 0 30px 60px -28px rgba(0, 28, 85, 0.55),
+  box-shadow: 0 30px 60px -28px rgba(26, 29, 34, 0.55),
     0 0 0 1px rgba(255, 255, 255, 0.6) inset;
 }
 
@@ -259,7 +259,7 @@
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.9);
-  box-shadow: 0 16px 34px -16px rgba(0, 28, 85, 0.5);
+  box-shadow: 0 16px 34px -16px rgba(26, 29, 34, 0.5);
   font-family: "Google Sans Regular";
   color: var(--ink-soft);
   font-size: 13px;
@@ -329,10 +329,10 @@
 }
 
 .greeting-highlight--0 {
-  --accent: #0e6ba8;
+  --accent: #b9531f;
 }
 .greeting-highlight--1 {
-  --accent: #0fb5c9;
+  --accent: #e0672f;
 }
 .greeting-highlight--2 {
   --accent: #f5a524;
@@ -358,7 +358,7 @@
   color: #15803d;
 }
 .greeting-highlight--0 .greeting-highlight-value {
-  color: #0e6ba8;
+  color: #b9531f;
 }
 
 .greeting-highlight-label {
@@ -493,7 +493,7 @@
 
 /* Keep the professional introduction stable and readable. */
 .greeting-focus {
-  color: #0a5e95;
+  color: #9c4419;
   font-family: "Google Sans Medium";
   font-size: 17px;
   line-height: 1.5;

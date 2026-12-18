@@ -1,5 +1,5 @@
 .publication-card-div {
-  --accent: #0e6ba8;
+  --accent: #b9531f;
   position: relative;
   overflow: hidden;
   flex: 1 1 28%;
@@ -25,7 +25,7 @@
 }
 
 .publication-card--1 {
-  --accent: #0fb5c9;
+  --accent: #e0672f;
 }
 .publication-card--2 {
   --accent: #f5a524;
@@ -98,7 +98,7 @@
   font-size: 13px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(14, 107, 168, 0.08);
+  background: rgba(185, 83, 31, 0.08);
 }
 
 @media (max-width: 1200px) {
