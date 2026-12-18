@@ -87,10 +87,24 @@
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Person","name":"Rahul Dhiman","jobTitle":"Project FMS Engineer | Technical Adviser, Mining Technology","worksFor":{"@type":"Organization","name":"PT Eramet Indonesia — Weda Bay Nickel"},"address":{"@type":"PostalAddress","addressLocality":"Weda","addressRegion":"North Maluku","addressCountry":"ID"},"email":"mailto:work.rahuldhiman@gmail.com","url":"https://lucky0000123.github.io/rahuldhiman-portfolio/","sameAs":["https://www.linkedin.com/in/rahul-dhiman2024/","https://github.com/Lucky0000123"],"knowsAbout":["Fleet Management Systems","Wenco Dynamic Dispatch","Mine Control","Autonomous Haulage Systems","Operational Technology","Rajant Kinetic Mesh","Siemens TIA Portal","Power BI"]}
     </script>
-  </head>
+  <style>
+#uhdr{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;padding:12px clamp(16px,4vw,40px);color:#fff;font:500 14px Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:background .3s}
+#uhdr.solid{background:rgba(14,18,28,.88);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(244,217,176,.12)}
+#uhdr nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+#uhdr nav a{color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;opacity:.85}
+#uhdr nav a:hover,#uhdr nav a.on{opacity:1;background:rgba(185,83,31,.22)}
+#uhdr nav .navcv{border:1px solid rgba(244,217,176,.5);margin-left:6px}
+.header-shell{display:none!important}
+#root{padding-top:64px}
+body{background:#0F1724!important}
+@media(max-width:760px){#uhdr nav{flex-wrap:nowrap;overflow-x:auto;max-width:100%}#uhdr nav a{font-size:12.5px;padding:7px 7px;white-space:nowrap}}
+</style>
+</head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
+    <header id="uhdr"><nav aria-label="Portfolio pages"><a href="../">Home</a><a data-r="#/experience" href="#/experience">Experience</a><a data-r="#/education" href="#/education">Education</a><a data-r="#/projects" href="#/projects">All projects</a><a href="../#contact">Contact</a><a class="navcv" href="../cv.pdf" target="_blank" rel="noopener">CV</a></nav></header>
     <div id="root"></div>
+    <script src="%PUBLIC_URL%/unify.js"></script>
     <!--
       This HTML file is a template.
       If you open it directly in the browser, you will see an empty page.

@@ -196,17 +196,17 @@ export const materialTealTheme = {
 };
 
 export const rahulTheme = {
-  body: "#F3EFE7",
-  text: "#1A1D22",
-  expTxtColor: "#15171C",
-  highlight: "#F4D9B0",
-  dark: "#15171C",
-  secondaryText: "#5B606A",
-  imageHighlight: "#B9531F",
-  compImgHighlight: "#E6E6E6",
-  jacketColor: "#2A2D33",
-  headerColor: "#B9531F77",
-  splashBg: "#15171C",
+  body: "#0F1724",
+  text: "#EEF1F6",
+  expTxtColor: "#EEF1F6",
+  highlight: "#1E2A3E",
+  dark: "#0A0F18",
+  secondaryText: "#A8B3C4",
+  imageHighlight: "#E0672F",
+  compImgHighlight: "#2A3448",
+  jacketColor: "#233048",
+  headerColor: "#0F172477",
+  splashBg: "#0A0F18",
 };
 
 export const chosenTheme = rahulTheme;
